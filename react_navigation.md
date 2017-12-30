@@ -9,9 +9,7 @@
 画面上下に表示されるタブを使って  画面遷移を  行うことができる。  
 `TabNavigator(RouteConfigs, TabNavigatorConfig)` を  利用して実装できる。
 
-RouteConfigs
-
----
+### RouteConfigs
 
 `TabNavigator`の第１引数には、タブ選択で表示される画面の設定を JOSN 形式で指定する。  
  キー名には画面を識別する  任意の文字を設定し、値には画面に対するオブジェクトを設定する。  
@@ -25,9 +23,7 @@ RouteConfigs
 | tabBarVisible | `false`にするとアイコンが非表示になる。デフォルトは`true`。                                        |
 | tabBarOnPress |  タブが押された時のコールバック。                                                                  |
 
-TabNavigatorConfig
-
----
+### TabNavigatorConfig
 
 `TabNavigator`の第２引数には、タブ画面の設定を JSON 形式で指定する。主な設定は以下の通り。
 
